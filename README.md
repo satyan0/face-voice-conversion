@@ -40,7 +40,7 @@ pip install torch torchaudio numpy scipy soundfile resampy pyworld \
             kaldiio matplotlib tqdm tensorboardX
 pip install parallel-wavegan   # vocoder
 ```
-
+## [Presentation link](https://docs.google.com/presentation/d/1OuF48EmuTnH8mHO2nMa9b_Z6TnsJ7QxGctC-rOO6LPg/edit?usp=sharing)
 ## How to run
 
 ### 1. Preprocess data
